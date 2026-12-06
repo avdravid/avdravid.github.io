@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Blog posts by Amil Dravid, PhD student at Berkeley AI Research."
+    />
+    <link rel="icon" type="image/png" href="../images/logo.png" />
+    <link rel="apple-touch-icon" href="../images/logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../assets/site.css?v=5" />
+    <title>Blog | Amil Dravid</title>
+  </head>
+  <body class="bg-white text-neutral-950 antialiased">
+    <main class="mx-auto max-w-6xl px-6 py-10 sm:px-8 md:py-16">
+      <nav aria-label="Site" class="site-nav">
+        <a href="../">Home</a>
+        <a href="./" aria-current="page">Blog</a>
+      </nav>
+      <div class="grid gap-12 md:grid-cols-[220px_minmax(0,1fr)] md:gap-16">
+        <aside class="md:self-start">
+          <div class="grid grid-cols-[7.5rem_minmax(11rem,1fr)] items-start gap-4 sm:grid-cols-[9rem_minmax(14rem,1fr)] sm:gap-5 md:block">
+            <img
+              src="../images/profile.jpg"
+              alt="Amil Dravid"
+              class="w-[7.5rem] justify-self-end border border-neutral-200 object-cover sm:w-36 md:mb-6 md:w-[12rem] md:justify-self-start"
+            />
+
+            <div class="min-w-0 justify-self-start text-left">
+              <h1
+                class="text-3xl font-medium leading-tight tracking-normal text-neutral-950"
+              >
+                Amil Dravid
+              </h1>
+
+              <p class="mt-3 text-base leading-7 text-neutral-950">
+                PhD Student<br />
+                Berkeley AI Research
+              </p>
+
+              <a
+                href="mailto:amil_dravid@berkeley.edu"
+                class="mt-4 inline-block break-words text-sm text-neutral-950 underline decoration-link/35 underline-offset-4 hover:decoration-neutral-950"
+              >
+                amil_dravid [at] berkeley.edu
+              </a>
+
+              <nav
+                aria-label="Profile links"
+                class="mt-6 flex flex-wrap gap-3 text-sm md:mt-8"
+              >
+                <a
+                  class="icon-link"
+                  href="https://scholar.google.com/citations?hl=en&amp;user=YZ8Y-sUAAAAJ&amp;view_op=list_works&amp;sortby=pubdate"
+                  aria-label="Google Scholar"
+                >
+                  <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                </a>
+                <a
+                  class="icon-link"
+                  href="https://x.com/_AmilDravid"
+                  aria-label="X"
+                >
+                  <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+                </a>
+                <a
+                  class="icon-link"
+                  href="https://github.com/avdravid?tab=repositories"
+                  aria-label="GitHub"
+                >
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+                <a
+                  class="icon-link"
+                  href="https://www.linkedin.com/in/amil-dravid/"
+                  aria-label="LinkedIn"
+                >
+                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+              </nav>
+            </div>
+          </div>
+        </aside>
+
+        <div class="space-y-14">
+          <section aria-labelledby="blog-heading">
+            <h2 id="blog-heading" class="section-heading">Blog</h2>
+
+            <div class="max-w-3xl">
+              <article class="publication">
+                <a href="https://avdravid.github.io/rosetta-neuron-scaling-blog/">
+                  <img
+                    src="../images/blog/rosetta-scaling.png"
+                    alt="Neurons of Pythia-12B and OPT-13B, with matched Rosetta Neurons connected across the two models"
+                    class="publication-image"
+                  />
+                </a>
+                <div>
+                  <h3 class="publication-title">
+                    <a class="blog-title-link" href="https://avdravid.github.io/rosetta-neuron-scaling-blog/"
+                      >Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization</a
+                    >
+                  </h3>
+                  <p class="publication-venue">
+                    <time datetime="2026-12-05">December 5, 2026</time>
+                  </p>
+                  <p class="publication-authors">
+                    Across language models up to 30B parameters and vision models up to 5B, the neurons that
+                    independently trained models share grow as a sublinear power law, become more selective
+                    with scale and, in language models, shift toward code and math.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

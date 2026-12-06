@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @source "../index.html";
+@source "../blog/index.html";
 @source not "../index.legacy.html";
 
 @font-face {
@@ -124,6 +125,22 @@
 
   .publication-note {
     @apply mt-1 text-sm italic text-neutral-500;
+  }
+
+  .site-nav {
+    @apply mb-10 flex justify-end gap-6 text-base md:mb-12;
+  }
+
+  .site-nav a {
+    @apply text-neutral-500 underline-offset-8 transition-colors hover:text-neutral-950;
+  }
+
+  .site-nav a[aria-current="page"] {
+    @apply text-neutral-950 underline decoration-link decoration-2;
+  }
+
+  .blog-title-link {
+    @apply transition-colors hover:text-link;
   }
 
   .publication-links {
